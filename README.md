@@ -11,7 +11,7 @@ Software project by Ammar Studio.
 
 ![Sahaba 300 repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=sahaba-300&theme=tokyonight&hide_border=true)
 
-[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
 
 ## Overview
 
